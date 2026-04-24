@@ -1,0 +1,18 @@
+{
+  "name": "Pompey Pool League",
+  "short_name": "Pompey Pool",
+  "description": "Portsmouth Pool League — Winter and Summer seasons, live scorecards, and fixtures.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#059669",
+  "background_color": "#f9fafb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

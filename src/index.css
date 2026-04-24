@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =============================================================
+   Base styles
+   ============================================================= */
+html, body {
+  font-family: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+/* =============================================================
+   Custom utilities
+   ============================================================= */
+@layer utilities {
+  .font-display { font-family: 'Fraunces', ui-serif, Georgia, serif; font-optical-sizing: auto; }
+  .font-body    { font-family: 'DM Sans', ui-sans-serif, system-ui, sans-serif; }
+  .tabular      { font-variant-numeric: tabular-nums; }
+
+  .scrollbar-thin::-webkit-scrollbar        { height: 6px; width: 6px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb  { background: #d1d5db; border-radius: 3px; }
+  .scrollbar-thin::-webkit-scrollbar-track  { background: transparent; }
+
+  /* Safe-area padding for iOS home indicator (sticky bottom buttons) */
+  .pb-safe  { padding-bottom: env(safe-area-inset-bottom); }
+}
